@@ -1,8 +1,8 @@
 
 ## 📚 Tópicos
 
-  - [Problema](#problema)
-  -[Funcionalidades](#Funcionalidades)
+  - [Problema](#problema) 
+  - [Funcionalidades](#Funcionalidades)
   - [Descrição do Sistema](#descrição-do-sistema)
   - [Arquitetura](#arquitetura)
     - [Visão Geral](#visão-geral)
