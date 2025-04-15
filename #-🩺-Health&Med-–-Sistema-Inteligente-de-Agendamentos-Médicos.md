@@ -1,6 +1,5 @@
 # 📚 Tópicos
 
-- [Hackathon Pos-Tech - Fiap]
 - [Problema](#problema)  
 - [Descrição do Sistema](#descrição-do-sistema)  
 - [Arquitetura](#arquitetura)  
