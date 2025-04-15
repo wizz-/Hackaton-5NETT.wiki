@@ -6,8 +6,7 @@
   - [Descrição do Sistema](#descrição-do-sistema)
   - [Arquitetura](#arquitetura)
     - [Visão Geral](#visão-geral)
-    - [Authentication/Authorization Service](#authenticationauthorization-service)
-
+    -
 ---
 
 ## Problema
@@ -32,6 +31,18 @@ Principais funcionalidades:
 - 🔍 **Busca inteligente** por médicos (por especialidade, localização, disponibilidade)  
 - 🔐 **Garantia de segurança e privacidade** dos dados  
 - 🌍 **Escalabilidade** para clínicas, consultórios e hospitais  
+
+---
+
+## 📜 Descrição do Sistema
+
+O **Health&Med** é um sistema de gerenciamento de consultas médicas, projetado para modernizar o acesso aos serviços de saúde. Seu objetivo principal é oferecer uma solução eficiente e intuitiva que permita:
+
+- 🧑‍⚕️ **Pacientes localizarem médicos** com facilidade e agendarem atendimentos sem burocracia  
+- 🩺 **Médicos organizarem suas agendas** de forma prática e centralizada  
+
+A plataforma atende às necessidades específicas do setor da saúde, com uma estrutura escalável, segura e pronta para integração com funcionalidades futuras, como telemedicina e notificações automatizadas.
+
 
 
 
