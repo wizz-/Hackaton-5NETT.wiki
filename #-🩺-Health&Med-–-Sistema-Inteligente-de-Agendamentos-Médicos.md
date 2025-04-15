@@ -9,7 +9,7 @@
     -
 ---
 
-## Problema
+## 📄Problema
 
 **Health&Med** é uma proposta de startup voltada para inovação no setor da saúde. O sistema foi idealizado para oferecer uma plataforma robusta, segura e escalável para o gerenciamento de agendamentos médicos, conectando pacientes e profissionais de forma prática e moderna.
 
@@ -23,7 +23,7 @@ A proposta é aliar tecnologia de ponta com uma experiência digital eficiente, 
 
 ---
 
-## Funcionalidade
+## 🛠️Funcionalidade
 
 Principais funcionalidades:
 - 📅 **Agendamento rápido de consultas**  
