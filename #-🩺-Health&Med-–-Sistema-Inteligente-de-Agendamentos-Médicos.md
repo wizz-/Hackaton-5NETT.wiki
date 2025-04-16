@@ -43,6 +43,16 @@ O **Health&Med** é um sistema de gerenciamento de consultas médicas, projetado
 
 A plataforma atende às necessidades específicas do setor da saúde, com uma estrutura escalável, segura e pronta para integração com funcionalidades futuras, como telemedicina e notificações automatizadas.
 
+---
+## Arquitetura
+
+---
+
+## Visão geral
+
+A tela de login a nível do médico deve seguir o padrão abaixo exibido.
+
+![image](https://github.com/user-attachments/assets/89a3e979-bf48-44cd-8012-a97dbe1156ec)
 
 
 
