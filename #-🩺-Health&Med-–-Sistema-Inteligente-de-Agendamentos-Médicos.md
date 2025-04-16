@@ -54,5 +54,9 @@ A tela de login a nível do médico deve seguir o padrão abaixo exibido.
 
 ![image](https://github.com/user-attachments/assets/89a3e979-bf48-44cd-8012-a97dbe1156ec)
 
+A tela nível paciente deve seguir o padrão abaixo.
+![image](https://github.com/user-attachments/assets/9cbf37a2-31fc-447a-a316-7eea8897c318)
+
+
 
 
